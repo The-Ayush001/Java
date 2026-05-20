@@ -24,5 +24,6 @@ public class Main {
             int num =(int) Math.round(Math.random()*10);
             System.out.println(num);
         }
+
     }
 }

@@ -1,4 +1,4 @@
-package com.encapsulation2;
+package encapsulation_prob.encapsulation2;
 
 public class BankAccount {
     private String accountNumber;

@@ -1,7 +1,7 @@
-package com.encapsulation1.utils;
+package encapsulation_prob.encapsulation1.utils;
 
-import com.encapsulation1.geometry.Circle;
-import com.encapsulation1.geometry.Rectangle;
+import encapsulation_prob.encapsulation1.geometry.Circle;
+import encapsulation_prob.encapsulation1.geometry.Rectangle;
 
 public class Calculator {
     static void main() {

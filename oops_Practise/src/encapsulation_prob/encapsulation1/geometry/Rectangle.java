@@ -1,4 +1,4 @@
-package com.encapsulation1.geometry;
+package encapsulation_prob.encapsulation1.geometry;
 
 public class Rectangle {
     public int length;

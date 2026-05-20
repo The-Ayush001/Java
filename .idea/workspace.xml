@@ -4,7 +4,52 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ae7aabc7-9151-4d0d-b148-9f98525fcf19" name="Changes" comment="" />
+    <list default="true" id="ae7aabc7-9151-4d0d-b148-9f98525fcf19" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Abstraction/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Abstraction/TestAbstraction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Abstraction/Transport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Abstraction/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/Parent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/TestVehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/TwoWheeler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/child.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/equal/EqualsAndHashCodeTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/equal/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/nested/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Linked_List/Linked_List.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Linked_List/src/Implementation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Linked_List/src/basic.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P1_Library/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P1_Library/DVD.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P1_Library/LibraryItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P1_Library/Magazine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P1_Library/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P2_Array_Opration/TestArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P2_Array_Opration/arrayOperations.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P3_abstract_class/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P3_abstract_class/Shape.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P3_abstract_class/Square.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P3_abstract_class/TestShapes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P4_interface_class/Bird.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P4_interface_class/Eagle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P4_interface_class/Flyable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/P4_interface_class/TestFly.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/encapsulation_prob/encapsulation3/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oops_Practise/src/encapsulation_prob/encapsulation3/person.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/C-8_OOPs_Introduction.iml" beforeDir="false" afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/C-8_OOPs_Introduction(Encap+Inher).iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Encapsulation/kgcoding/knowledgeGate/GetterTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Encapsulation/kgcoding/knowledgeGate/GetterTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/maths_class/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/maths_class/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/oops_Practise/src/com/encapsulation1/geometry/Circle.java" beforeDir="false" afterPath="$PROJECT_DIR$/oops_Practise/src/encapsulation_prob/encapsulation1/geometry/Circle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/oops_Practise/src/com/encapsulation1/geometry/Rectangle.java" beforeDir="false" afterPath="$PROJECT_DIR$/oops_Practise/src/encapsulation_prob/encapsulation1/geometry/Rectangle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/oops_Practise/src/com/encapsulation1/utils/Calculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/oops_Practise/src/encapsulation_prob/encapsulation1/utils/Calculator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/oops_Practise/src/com/encapsulation2/BankAccount.java" beforeDir="false" afterPath="$PROJECT_DIR$/oops_Practise/src/encapsulation_prob/encapsulation2/BankAccount.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/oops_Practise/src/com/encapsulation2/Customer.java" beforeDir="false" afterPath="$PROJECT_DIR$/oops_Practise/src/encapsulation_prob/encapsulation2/Customer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/oops_Practise/src/com/encapsulation3/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/oops_Practise/src/com/encapsulation3/person.java" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,14 +58,33 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;The-Ayush001&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/The-Ayush001/Java.git&quot;,
+    &quot;accountId&quot;: &quot;b6def29f-5da3-4a33-94b6-766ac333989d&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="36jyWSFf0HpWkEO20cRRxlpe6z6" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -34,25 +98,41 @@
     "Application.Course.executor": "Run",
     "Application.Coustomer.executor": "Run",
     "Application.Driver.executor": "Run",
+    "Application.EqualsAndHashCodeTest.executor": "Run",
     "Application.Exercise_2.executor": "Run",
     "Application.GetterTest.executor": "Run",
+    "Application.Implementation.executor": "Run",
     "Application.L_1_Ternary_Operator.executor": "Run",
     "Application.L_2_Switch_condition.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.TestAbstraction.executor": "Run",
+    "Application.TestArray.executor": "Run",
+    "Application.TestFly.executor": "Run",
+    "Application.TestShapes.executor": "Run",
+    "Application.TestVehicle.executor": "Run",
     "Application.Varargs.executor": "Run",
+    "Application.basic.executor": "Run",
+    "Application.child.executor": "Run",
     "Application.person.executor": "Run",
     "Application.practice_set_2.executor": "Run",
+    "Application.practice_set_3.executor": "Run",
     "Application.practice_set_6.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "onboarding.tips.debug.path": "D:/Ayush code/java/maths_class/src/Main.java",
+    "last_opened_file_path": "D:/JAVA/java",
+    "onboarding.tips.debug.path": "D:/Ayush code/java/abstraction/src/Main.java",
     "settings.editor.selected.configurable": "MTHome",
     "settings.editor.splitter.proportion": "0.3170189"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\JAVA\java\C-8_OOPs_Introduction\src" />
       <recent name="D:\Ayush code\java" />
     </key>
   </component>
@@ -65,5 +145,31 @@
       <updated>1765534307820</updated>
     </task>
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Java Notes" />
+    <option name="LAST_COMMIT_MESSAGE" value="" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Linked_List/src/Implementation.java</url>
+          <line>34</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
