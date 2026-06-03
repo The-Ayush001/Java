@@ -31,7 +31,7 @@ public class Main{
         System.out.printf("Good Morning %s \n", srt);
 
 //   STRING METHOD
-//        String Method:-They can be used to find the length of the string,convert to lowercase,etc.
+//        String Thread_Method:-They can be used to find the length of the string,convert to lowercase,etc.
 //                      01234  :- indexing
         String name3 = "AyusH";
 

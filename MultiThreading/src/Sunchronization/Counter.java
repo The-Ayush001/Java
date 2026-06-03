@@ -1,0 +1,13 @@
+package Sunchronization;
+
+public class Counter {
+    private int count = 0;
+
+    public synchronized void increment(){
+        count++; // critical section
+    }
+
+    public int getCount() {
+        return count;
+    }
+}

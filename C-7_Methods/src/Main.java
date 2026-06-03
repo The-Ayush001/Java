@@ -25,7 +25,7 @@ public class Main{
         arr[1]=50;
     }
 
-//    Method overloading: name are same but argument are change
+//    Thread_Method overloading: name are same but argument are change
     static void foo(){   //no argument
         System.out.println("Good Morning bro!");
     }
@@ -35,7 +35,7 @@ public class Main{
 
 
     static void main(String[] args) {
-//        Method: A method is a function write inside a class. Since java is an Object Oriented language,
+//        Thread_Method: A method is a function write inside a class. Since java is an Object Oriented language,
 //        we need to write the method inside some class.
         int a=3;
         int b=5;
@@ -62,7 +62,7 @@ public class Main{
         System.out.println("The value of array after running change is: "+ Arrays.toString(marks));
 
 //        METHOD OVERLOADING :- Two or more methods can have same name but different parameters.Such methods are called overloaded methods.
-        System.out.println("Method Overloading");
+        System.out.println("Thread_Method Overloading");
         foo();
         foo( 100);
     }

@@ -19,7 +19,7 @@ public class Car {
         currentFuelInLiters = 6;
     }
 
-//   Instance Method
+//   Instance Thread_Method
     public Car start(){
         if(currentFuelInLiters ==0 ){
             System.out.println("Car is out if fuel, can not start");
