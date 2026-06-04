@@ -5,33 +5,63 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ae7aabc7-9151-4d0d-b148-9f98525fcf19" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Thread/Thread.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/LambdaMethod/LambdaExpression.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/LambdaMethod/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/LambdaMethod/Student.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Lock/BankAccount.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Lock/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Lock/ReadWriteCounter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Lock/ReentrantExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Lock/UnfairLockExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/MyThread.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Sunchronization/Counter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Sunchronization/MyThread.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Sunchronization/Test.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Thread_Communication/ThreadCommunication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Thread_Method/MyThread_interrupt.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Thread_Method/MyThread_run.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Thread_Method/MyThread_setDaemon.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Thread_Method/MyThread_setPriority.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Thread_Method/MyThread_yield.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Thread_Method/My_Thread_join.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/Thread_Method/My_Thread_sleep.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Thread/src/world.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Enum/src/Enum_forLaptop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Enum/src/Enum_withCondition.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Enum/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lambda_Expression/src/LambdaExp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SteamAPI/src/SteamAPI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String/String.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Variable_DataType/Variable_DataType.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/toString_Method/toString_Method.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/C-3_String/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/C-3_String/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/C-7_Methods/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/C-7_Methods/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Class_Object/src/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/Class_Object/src/Car.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-1_variable_and_dataType/C-1_variable_and_dataType.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Arrays/Arrays.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-1_variable_and_dataType/src/Exercise_1.java" beforeDir="false" afterPath="$PROJECT_DIR$/Variable_DataType/src/Exercise_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-1_variable_and_dataType/src/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/Variable_DataType/src/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-1_variable_and_dataType/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Variable_DataType/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-1_variable_and_dataType/src/practice_set_1.java" beforeDir="false" afterPath="$PROJECT_DIR$/Variable_DataType/src/practice_set_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-2_operator_and_expressions/C-2_operator_and_expressions.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Conditionals/Conditionals.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-2_operator_and_expressions/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Operator_Expressions/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-2_operator_and_expressions/src/practice_set_2.java" beforeDir="false" afterPath="$PROJECT_DIR$/Operator_Expressions/src/practice_set_2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-3_String/C-3_String.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Enum/Enum.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-3_String/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/String/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-3_String/src/practice_set_3.java" beforeDir="false" afterPath="$PROJECT_DIR$/String/src/practice_set_3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-4_Conditionals/C-4_Conditionals.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lambda_Expression/Lambda_Expression.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-4_Conditionals/src/Exercise_2.java" beforeDir="false" afterPath="$PROJECT_DIR$/Conditionals/src/Exercise_2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-4_Conditionals/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Conditionals/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-4_Conditionals/src/practice_set_4.java" beforeDir="false" afterPath="$PROJECT_DIR$/Conditionals/src/practice_set_4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-5_Loop/C-5_Loop.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Loop/Loop.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-5_Loop/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Loop/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-5_Loop/src/practice_set_5.java" beforeDir="false" afterPath="$PROJECT_DIR$/Loop/src/practice_set_5.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-6_Arrays/C-6_Arrays.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Methods/Methods.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-6_Arrays/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Arrays/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-6_Arrays/src/practice_set_6.java" beforeDir="false" afterPath="$PROJECT_DIR$/Arrays/src/practice_set_6.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-7_Methods/C-7_Methods.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Operator_Expressions/Operator_Expressions.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-7_Methods/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Methods/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-7_Methods/src/Varargs.java" beforeDir="false" afterPath="$PROJECT_DIR$/Methods/src/Varargs.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/C-8_OOPs_Introduction(Encap+Inher).iml" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/OOPs_Introduction(Encap+Inher).iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Abstraction/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Abstraction/Car.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Abstraction/TestAbstraction.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Abstraction/TestAbstraction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Abstraction/Transport.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Abstraction/Transport.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Abstraction/Vehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Abstraction/Vehicle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Encapsulation/kgcoding/AccessTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Encapsulation/kgcoding/AccessTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Encapsulation/kgcoding/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Encapsulation/kgcoding/Car.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Encapsulation/kgcoding/gatterSetter/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Encapsulation/kgcoding/gatterSetter/Car.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Encapsulation/kgcoding/knowledgeGate/GetterTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Encapsulation/kgcoding/knowledgeGate/GetterTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/Parent.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Inheritance/Parent.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/TestVehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Inheritance/TestVehicle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/TwoWheeler.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Inheritance/TwoWheeler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/Vehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Inheritance/Vehicle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Inheritance/child.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Inheritance/child.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/equal/EqualsAndHashCodeTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/equal/EqualsAndHashCodeTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/equal/Person.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/equal/Person.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C-8_OOPs_Introduction/src/nested/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/OOPs_Introduction/src/nested/Car.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/L-7/L-7.iml" beforeDir="false" afterPath="$PROJECT_DIR$/SteamAPI/SteamAPI.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/L-7/src/L_1_Ternary_Operator.java" beforeDir="false" afterPath="$PROJECT_DIR$/toString_Method/src/L_1_Ternary_Operator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/L-7/src/L_2_Switch_condition.java" beforeDir="false" afterPath="$PROJECT_DIR$/toString_Method/src/L_2_Switch_condition.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/L-7/src/toString_method/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/toString_Method/src/toString_method/Car.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MultiThreading/MultiThreading.iml" beforeDir="false" afterPath="$PROJECT_DIR$/MultiThreading/MultiThreading.iml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,12 +111,15 @@
     "Application.Course.executor": "Run",
     "Application.Coustomer.executor": "Run",
     "Application.Driver.executor": "Run",
+    "Application.Enum_forLaptop.executor": "Run",
+    "Application.Enum_withCondition.executor": "Run",
     "Application.EqualsAndHashCodeTest.executor": "Run",
     "Application.Exercise_2.executor": "Run",
     "Application.GetterTest.executor": "Run",
     "Application.Implementation.executor": "Run",
     "Application.L_1_Ternary_Operator.executor": "Run",
     "Application.L_2_Switch_condition.executor": "Run",
+    "Application.LambdaExp.executor": "Run",
     "Application.LambdaExpression.executor": "Run",
     "Application.Main.executor": "Run",
     "Application.MyThread.executor": "Run",
@@ -100,6 +133,8 @@
     "Application.My_Thread_sleep.executor": "Run",
     "Application.ReadWriteCounter.executor": "Run",
     "Application.ReentrantExample.executor": "Run",
+    "Application.Steam.executor": "Run",
+    "Application.SteamAPI.executor": "Run",
     "Application.Test.executor": "Run",
     "Application.TestAbstraction.executor": "Run",
     "Application.TestArray.executor": "Run",
@@ -123,13 +158,14 @@
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/JAVA/java",
-    "onboarding.tips.debug.path": "D:/JAVA/java/Thread/src/Main.java",
+    "onboarding.tips.debug.path": "D:/JAVA/java/Lambda_Expression/src/Main.java",
     "settings.editor.selected.configurable": "settings.qodana",
     "settings.editor.splitter.proportion": "0.3170189"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\JAVA\java" />
       <recent name="D:\JAVA\java\C-8_OOPs_Introduction\src" />
       <recent name="D:\Ayush code\java" />
     </key>
